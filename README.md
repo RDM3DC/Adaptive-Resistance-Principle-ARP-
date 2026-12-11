@@ -263,3 +263,10 @@ MIT License — see [LICENSE](LICENSE)
 # Support
 
 [https://cash.app/$rdm3d](https://cash.app/$rdm3d)
+
+
+## AMG adaptive computation research (2026-12-11)
+
+Keep the original intensity- and flux-driven conductance laws unchanged. The separate AMG refinement contract accepts only residual-decreasing proposals with a declared contraction q_AMG; halving follows only for certified accepted steps. A_AMG and V_j represent proposed memory admission and estimated net saved work, not modifications to the physical conductance ODE. Additive speculative-work bounds require same-start fallback and explicit cost accounting.
+
+[Canonical AMG symbol extension](https://github.com/RDM3DC/canonical-core/blob/a48d648a5f6387ae9512f027520c84869c34535f/docs/amg-symbol-registry-v1.md) · [AMG01–06 research record and corrected negative results](https://github.com/RDM3DC/Groks-Matrix-PI_a/blob/29c20648f56035a9bb7132895998fc9c1534b029/README.md). AMG05: 10/10 restricted smooth-near-repeat checks; AMG06 corrected: 6/9, zero successful recoveries in 192 probes, all three efficiency/generalization targets failed. These are synthetic scalar solver results, not new geometry or physics.
